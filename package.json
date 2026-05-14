@@ -1,0 +1,29 @@
+{
+  "name": "node-runtime-monitor",
+  "version": "0.1.0",
+  "description": "Lightweight Node.js runtime monitoring and observability middleware using perf_hooks and native APIs.",
+  "main": "index.js",
+  "type": "commonjs",
+  "keywords": [
+    "nodejs",
+    "monitoring",
+    "observability",
+    "metrics",
+    "performance",
+    "event-loop",
+    "gc",
+    "express",
+    "runtime-monitor",
+    "perf-hooks"
+  ],
+  "homepage": "https://github.com/jhamayank02/node-runtime-monitor",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jhamayank02/node-runtime-monitor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jhamayank02/node-runtime-monitor/issues"
+  },
+  "license": "MIT",
+  "author": "jhamayank02"
+}
