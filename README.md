@@ -6,6 +6,8 @@ It collects runtime stats (CPU, memory, process info, GC, and event loop behavio
 
 Zero external runtime dependencies in Node.js. The dashboard UI uses only Chart.js loaded from a CDN in `src/public/index.html`.
 
+<img width="1900" height="1325" alt="node-runtime-monitor" src="https://github.com/user-attachments/assets/aba5560e-b88c-4522-9bcc-bc7ebea17de4" />
+
 ## Install
 
 ```bash
